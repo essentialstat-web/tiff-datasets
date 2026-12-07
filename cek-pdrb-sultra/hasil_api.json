@@ -1,4 +1,5 @@
 {
+ "_waktu": "2026-12-07 10:02",
  "7472": {
   "T01": {
    "status": "⚠️",
@@ -878,6 +879,3466 @@
    "var_id": 413,
    "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 6 Komponen Pengeluaran di Kabupaten Muna",
    "url": "https://munakab.bps.go.id/id/statistics-table/2/NDEzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T16": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  }
+ },
+ "7403": {
+  "T01": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 211,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Konawe",
+   "url": "https://konawekab.bps.go.id/id/statistics-table/2/MjExIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 212,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Konstan Kabupaten Konawe",
+   "url": "https://konawekab.bps.go.id/id/statistics-table/2/MjEyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 213,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Konawe ",
+   "url": "https://konawekab.bps.go.id/id/statistics-table/2/MjEzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 214,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Konawe",
+   "url": "https://konawekab.bps.go.id/id/statistics-table/2/MjE0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 215,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Konawe",
+   "url": "https://konawekab.bps.go.id/id/statistics-table/2/MjE1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 216,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Konawe",
+   "url": "https://konawekab.bps.go.id/id/statistics-table/2/MjE2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T08": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T09": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 217,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Konawe",
+   "url": "https://konawekab.bps.go.id/id/statistics-table/2/MjE3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 218,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Konstan 2010 Kabupaten Konawe",
+   "url": "https://konawekab.bps.go.id/id/statistics-table/2/MjE4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 219,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Konawe",
+   "url": "https://konawekab.bps.go.id/id/statistics-table/2/MjE5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 220,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Konawe",
+   "url": "https://konawekab.bps.go.id/id/statistics-table/2/MjIwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 221,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Konawe",
+   "url": "https://konawekab.bps.go.id/id/statistics-table/2/MjIxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 222,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Konawe",
+   "url": "https://konawekab.bps.go.id/id/statistics-table/2/MjIyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 256,
+   "judul_web": "Sumber Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut Lima Komponen Pengeluaran Kabupaten Konawe, 2026",
+   "url": "https://konawekab.bps.go.id/id/statistics-table/2/MjU2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T16": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 255,
+   "judul_web": "Sumber Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut Lima Komponen Pengeluaran Kabupaten Konawe, 2026",
+   "url": "https://konawekab.bps.go.id/id/statistics-table/2/MjU1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  }
+ },
+ "7404": {
+  "T01": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 917,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Kolaka",
+   "url": "https://kolakakab.bps.go.id/id/statistics-table/2/OTE3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 918,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Konstan Kabupaten Kolaka",
+   "url": "https://kolakakab.bps.go.id/id/statistics-table/2/OTE4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 919,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Kolaka",
+   "url": "https://kolakakab.bps.go.id/id/statistics-table/2/OTE5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 920,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Kolaka",
+   "url": "https://kolakakab.bps.go.id/id/statistics-table/2/OTIwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 921,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Kolaka",
+   "url": "https://kolakakab.bps.go.id/id/statistics-table/2/OTIxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 922,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Kolaka",
+   "url": "https://kolakakab.bps.go.id/id/statistics-table/2/OTIyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "A",
+     "kolom": "Tw III",
+     "rilis": 0.18,
+     "web": null
+    },
+    {
+     "baris": "B",
+     "kolom": "Tw III",
+     "rilis": 0.06,
+     "web": null
+    },
+    {
+     "baris": "C",
+     "kolom": "Tw III",
+     "rilis": 1.63,
+     "web": null
+    },
+    {
+     "baris": "D",
+     "kolom": "Tw III",
+     "rilis": 0.0,
+     "web": null
+    },
+    {
+     "baris": "E",
+     "kolom": "Tw III",
+     "rilis": 0.01,
+     "web": null
+    },
+    {
+     "baris": "F",
+     "kolom": "Tw III",
+     "rilis": 1.88,
+     "web": null
+    },
+    {
+     "baris": "G",
+     "kolom": "Tw III",
+     "rilis": 0.82,
+     "web": null
+    },
+    {
+     "baris": "H",
+     "kolom": "Tw III",
+     "rilis": 0.18,
+     "web": null
+    },
+    {
+     "baris": "I",
+     "kolom": "Tw III",
+     "rilis": 0.08,
+     "web": null
+    },
+    {
+     "baris": "J",
+     "kolom": "Tw III",
+     "rilis": 0.15,
+     "web": null
+    },
+    {
+     "baris": "K",
+     "kolom": "Tw III",
+     "rilis": 0.03,
+     "web": null
+    },
+    {
+     "baris": "L",
+     "kolom": "Tw III",
+     "rilis": -0.05,
+     "web": null
+    },
+    {
+     "baris": "M,N",
+     "kolom": "Tw III",
+     "rilis": 0.02,
+     "web": null
+    },
+    {
+     "baris": "O",
+     "kolom": "Tw III",
+     "rilis": 0.3,
+     "web": null
+    },
+    {
+     "baris": "P",
+     "kolom": "Tw III",
+     "rilis": 0.19,
+     "web": null
+    },
+    {
+     "baris": "Q",
+     "kolom": "Tw III",
+     "rilis": 0.03,
+     "web": null
+    },
+    {
+     "baris": "R,S,T,U",
+     "kolom": "Tw III",
+     "rilis": 0.05,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 7.01,
+     "web": null
+    }
+   ],
+   "var_id": 992,
+   "judul_web": "Sumber Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka (persen)\n",
+   "url": "https://kolakakab.bps.go.id/id/statistics-table/2/OTkyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T08": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "A",
+     "kolom": "Tw III",
+     "rilis": 0.07,
+     "web": null
+    },
+    {
+     "baris": "B",
+     "kolom": "Tw III",
+     "rilis": 0.35,
+     "web": null
+    },
+    {
+     "baris": "C",
+     "kolom": "Tw III",
+     "rilis": 2.12,
+     "web": null
+    },
+    {
+     "baris": "D",
+     "kolom": "Tw III",
+     "rilis": 0.0,
+     "web": null
+    },
+    {
+     "baris": "E",
+     "kolom": "Tw III",
+     "rilis": 0.0,
+     "web": null
+    },
+    {
+     "baris": "F",
+     "kolom": "Tw III",
+     "rilis": 2.27,
+     "web": null
+    },
+    {
+     "baris": "G",
+     "kolom": "Tw III",
+     "rilis": 0.83,
+     "web": null
+    },
+    {
+     "baris": "H",
+     "kolom": "Tw III",
+     "rilis": 0.14,
+     "web": null
+    },
+    {
+     "baris": "I",
+     "kolom": "Tw III",
+     "rilis": 0.07,
+     "web": null
+    },
+    {
+     "baris": "J",
+     "kolom": "Tw III",
+     "rilis": 0.12,
+     "web": null
+    },
+    {
+     "baris": "K",
+     "kolom": "Tw III",
+     "rilis": 0.12,
+     "web": null
+    },
+    {
+     "baris": "L",
+     "kolom": "Tw III",
+     "rilis": -0.01,
+     "web": null
+    },
+    {
+     "baris": "M,N",
+     "kolom": "Tw III",
+     "rilis": 0.02,
+     "web": null
+    },
+    {
+     "baris": "O",
+     "kolom": "Tw III",
+     "rilis": 0.12,
+     "web": null
+    },
+    {
+     "baris": "P",
+     "kolom": "Tw III",
+     "rilis": 0.12,
+     "web": null
+    },
+    {
+     "baris": "Q",
+     "kolom": "Tw III",
+     "rilis": 0.03,
+     "web": null
+    },
+    {
+     "baris": "R,S,T,U",
+     "kolom": "Tw III",
+     "rilis": 0.05,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 6.44,
+     "web": null
+    }
+   ],
+   "var_id": 993,
+   "judul_web": "Sumber Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka (persen)\n",
+   "url": "https://kolakakab.bps.go.id/id/statistics-table/2/OTkzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T09": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (3 tabel serupa)",
+   "var_id": 925,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Kolaka",
+   "url": "https://kolakakab.bps.go.id/id/statistics-table/2/OTI1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (3 tabel serupa)",
+   "var_id": 926,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Konstan 2010 Kabupaten Kolaka",
+   "url": "https://kolakakab.bps.go.id/id/statistics-table/2/OTI2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (3 tabel serupa)",
+   "var_id": 929,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Kolaka",
+   "url": "https://kolakakab.bps.go.id/id/statistics-table/2/OTI5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 930,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Kolaka",
+   "url": "https://kolakakab.bps.go.id/id/statistics-table/2/OTMwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 931,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Kolaka",
+   "url": "https://kolakakab.bps.go.id/id/statistics-table/2/OTMxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 932,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Kolaka",
+   "url": "https://kolakakab.bps.go.id/id/statistics-table/2/OTMyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T16": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  }
+ },
+ "7405": {
+  "T01": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 243,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/MjQzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 244,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Konstan Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/MjQ0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 245,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/MjQ1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 246,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/MjQ2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 247,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/MjQ3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 248,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/MjQ4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 277,
+   "judul_web": "Sumber Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/Mjc3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T08": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 278,
+   "judul_web": "Sumber Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/Mjc4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T09": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (3 tabel serupa)",
+   "var_id": 234,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/MjM0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (3 tabel serupa)",
+   "var_id": 237,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Konstan 2010 Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/MjM3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (3 tabel serupa)",
+   "var_id": 238,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/MjM4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (3 tabel serupa)",
+   "var_id": 239,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/MjM5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (3 tabel serupa)",
+   "var_id": 240,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/MjQwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (3 tabel serupa)",
+   "var_id": 241,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/MjQxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 276,
+   "judul_web": "Sumber Pertumbuhan (Y-on-Y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut Lima Komponen Pengeluaran Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/Mjc2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T16": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 275,
+   "judul_web": "Sumber Pertumbuhan (C-to-C) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut Lima Komponen Pengeluaran Kabupaten Konawe Selatan",
+   "url": "https://konselkab.bps.go.id/id/statistics-table/2/Mjc1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  }
+ },
+ "7406": {
+  "T01": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 237,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Bombana",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/MjM3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 238,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Konstan Kabupaten Bombana",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/MjM4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 239,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Bombana",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/MjM5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 240,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Bombana",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/MjQwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 241,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Bombana",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/MjQxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 242,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Bombana",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/MjQyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 275,
+   "judul_web": "Sumber Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Bombana (persen)",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/Mjc1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T08": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 276,
+   "judul_web": "Sumber Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kabupaten Bombana (persen)",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/Mjc2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T09": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 243,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Bombana",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/MjQzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 244,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Konstan Kabupaten Bombana",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/MjQ0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 245,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Bombana",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/MjQ1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 246,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Bombana",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/MjQ2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 248,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Bombana",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/MjQ4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 247,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Bombana",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/MjQ3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 273,
+   "judul_web": "Sumber Pertumbuhan (Y-on-Y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut Lima Komponen Pengeluaran Kabupaten Bombana (persen) ",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/MjczIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T16": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 274,
+   "judul_web": "Sumber Pertumbuhan (C-to-C) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut Lima Komponen Pengeluaran Kabupaten Bombana (persen) ",
+   "url": "https://bombanakab.bps.go.id/id/statistics-table/2/Mjc0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  }
+ },
+ "7407": {
+  "T01": {
+   "status": "✅",
+   "catatan": "54 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 336,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Berlaku Menurut 17 Kategori Lapangan Usaha Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzM2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "✅",
+   "catatan": "54 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 337,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzM3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "✅",
+   "catatan": "54 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 328,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Berlaku Menurut 17 Kategori Lapangan Usaha Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzI4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "✅",
+   "catatan": "54 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 332,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzMyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "✅",
+   "catatan": "54 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 334,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzM0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "✅",
+   "catatan": "54 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 330,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzMwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "⚠️",
+   "catatan": "1 angka beda (C Tw III: rilis 0.08 vs web 0.01)",
+   "beda": [
+    {
+     "baris": "C",
+     "kolom": "Tw III",
+     "rilis": 0.08,
+     "web": 0.01
+    }
+   ],
+   "var_id": 342,
+   "judul_web": "Sumber Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzQyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T08": {
+   "status": "✅",
+   "catatan": "54 angka cocok",
+   "beda": [],
+   "var_id": 343,
+   "judul_web": "Sumber Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzQzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T09": {
+   "status": "✅",
+   "catatan": "18 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 338,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 5 Komponen Pengeluaran Atas Dasar Harga Berlaku Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzM4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "✅",
+   "catatan": "18 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 339,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 5 Komponen Pengeluaran Atas Dasar Harga Konstan (2010=100) Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzM5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "✅",
+   "catatan": "18 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 329,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 5 Komponen Pengeluaran Atas Dasar Harga Berlaku Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzI5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "✅",
+   "catatan": "15 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 333,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 5 Komponen Pengeluaran Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzMzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "✅",
+   "catatan": "15 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 335,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 5 Komponen Pengeluaran Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzM1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "✅",
+   "catatan": "15 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 331,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan  Atas Dasar Harga Konstan (2010=100) Menurut 5 Komponen Pengeluaran Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzMxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "✅",
+   "catatan": "15 angka cocok",
+   "beda": [],
+   "var_id": 341,
+   "judul_web": "Sumber Pertumbuhan (Y-on-Y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut Lima Komponen Pengeluaran Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzQxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T16": {
+   "status": "✅",
+   "catatan": "15 angka cocok",
+   "beda": [],
+   "var_id": 340,
+   "judul_web": "Sumber Pertumbuhan (C-to-C) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut Lima Komponen Pengeluaran Kabupaten Wakatobi",
+   "url": "https://wakatobikab.bps.go.id/id/statistics-table/2/MzQwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  }
+ },
+ "7408": {
+  "T01": {
+   "status": "✅",
+   "catatan": "54 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 286,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Berlaku Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/Mjg2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "✅",
+   "catatan": "54 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 287,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/Mjg3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "✅",
+   "catatan": "54 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 288,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Berlaku Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/Mjg4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "✅",
+   "catatan": "54 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 289,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/Mjg5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "✅",
+   "catatan": "54 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 290,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/MjkwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "✅",
+   "catatan": "54 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 291,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/MjkxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "✅",
+   "catatan": "54 angka cocok",
+   "beda": [],
+   "var_id": 292,
+   "judul_web": "Sumber Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/MjkyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T08": {
+   "status": "✅",
+   "catatan": "54 angka cocok",
+   "beda": [],
+   "var_id": 293,
+   "judul_web": "Sumber Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/MjkzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T09": {
+   "status": "✅",
+   "catatan": "18 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 280,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 5 Komponen Pengeluaran Atas Dasar Harga Berlaku Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/MjgwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "✅",
+   "catatan": "18 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 281,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 5 Komponen Pengeluaran Atas Dasar Harga Konstan (2010=100) Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/MjgxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "✅",
+   "catatan": "18 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 282,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 5 Komponen Pengeluaran Atas Dasar Harga Berlaku Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/MjgyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "✅",
+   "catatan": "15 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 283,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 5 Komponen Pengeluaran Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/MjgzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "✅",
+   "catatan": "15 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 284,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 5 Komponen Pengeluaran Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/Mjg0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "✅",
+   "catatan": "15 angka cocok (2 tabel serupa)",
+   "beda": [],
+   "var_id": 285,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan  Atas Dasar Harga Konstan (2010=100) Menurut 5 Komponen Pengeluaran Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/Mjg1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "✅",
+   "catatan": "15 angka cocok",
+   "beda": [],
+   "var_id": 295,
+   "judul_web": "Sumber Pertumbuhan (Y-on-Y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut Lima Komponen Pengeluaran Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/Mjk1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T16": {
+   "status": "✅",
+   "catatan": "15 angka cocok",
+   "beda": [],
+   "var_id": 294,
+   "judul_web": "Sumber Pertumbuhan (C-to-C) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut Lima Komponen Pengeluaran Kabupaten Kolaka Utara",
+   "url": "https://kolutkab.bps.go.id/id/statistics-table/2/Mjk0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  }
+ },
+ "7409": {
+  "T01": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 282,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Buton Utara",
+   "url": "https://buturkab.bps.go.id/id/statistics-table/2/MjgyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 286,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Konstan 2010 Kabupaten Buton Utara",
+   "url": "https://buturkab.bps.go.id/id/statistics-table/2/Mjg2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 287,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Buton Utara",
+   "url": "https://buturkab.bps.go.id/id/statistics-table/2/Mjg3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 288,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Buton Utara",
+   "url": "https://buturkab.bps.go.id/id/statistics-table/2/Mjg4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 291,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Buton Utara",
+   "url": "https://buturkab.bps.go.id/id/statistics-table/2/MjkxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 293,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Buton Utara",
+   "url": "https://buturkab.bps.go.id/id/statistics-table/2/MjkzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T08": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T09": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 294,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Buton Utara",
+   "url": "https://buturkab.bps.go.id/id/statistics-table/2/Mjk0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 295,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Konstan 2010 Kabupaten Buton Utara",
+   "url": "https://buturkab.bps.go.id/id/statistics-table/2/Mjk1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 296,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Buton Utara",
+   "url": "https://buturkab.bps.go.id/id/statistics-table/2/Mjk2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 297,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Buton Utara",
+   "url": "https://buturkab.bps.go.id/id/statistics-table/2/Mjk3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 298,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Buton Utara",
+   "url": "https://buturkab.bps.go.id/id/statistics-table/2/Mjk4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 299,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Buton Utara",
+   "url": "https://buturkab.bps.go.id/id/statistics-table/2/Mjk5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T16": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  }
+ },
+ "7410": {
+  "T01": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 136,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Konawe Utara",
+   "url": "https://konutkab.bps.go.id/id/statistics-table/2/MTM2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 137,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Konstan Kabupaten Konawe Utara",
+   "url": "https://konutkab.bps.go.id/id/statistics-table/2/MTM3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 139,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Konawe Utara",
+   "url": "https://konutkab.bps.go.id/id/statistics-table/2/MTM5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 140,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Konawe Utara",
+   "url": "https://konutkab.bps.go.id/id/statistics-table/2/MTQwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 141,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Konawe Utara",
+   "url": "https://konutkab.bps.go.id/id/statistics-table/2/MTQxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 144,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Konawe Utara",
+   "url": "https://konutkab.bps.go.id/id/statistics-table/2/MTQ0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T08": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T09": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 145,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Konawe Utara",
+   "url": "https://konutkab.bps.go.id/id/statistics-table/2/MTQ1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 147,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Konstan 2010 Kabupaten Konawe Utara",
+   "url": "https://konutkab.bps.go.id/id/statistics-table/2/MTQ3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 149,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Konawe Utara",
+   "url": "https://konutkab.bps.go.id/id/statistics-table/2/MTQ5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 151,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Konawe Utara",
+   "url": "https://konutkab.bps.go.id/id/statistics-table/2/MTUxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 153,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Konawe Utara",
+   "url": "https://konutkab.bps.go.id/id/statistics-table/2/MTUzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 156,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Konawe Utara",
+   "url": "https://konutkab.bps.go.id/id/statistics-table/2/MTU2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T16": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  }
+ },
+ "7411": {
+  "T01": {
+   "status": "✅",
+   "catatan": "54 angka cocok",
+   "beda": [],
+   "var_id": 625,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Berlaku Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjI1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "✅",
+   "catatan": "54 angka cocok",
+   "beda": [],
+   "var_id": 622,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjIyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "✅",
+   "catatan": "54 angka cocok",
+   "beda": [],
+   "var_id": 626,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Berlaku Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjI2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "✅",
+   "catatan": "54 angka cocok",
+   "beda": [],
+   "var_id": 627,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjI3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "✅",
+   "catatan": "54 angka cocok",
+   "beda": [],
+   "var_id": 628,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjI4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "✅",
+   "catatan": "54 angka cocok",
+   "beda": [],
+   "var_id": 629,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjI5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "⚠️",
+   "catatan": "1 angka beda (C Tw III: rilis 0.08 vs web 0.02)",
+   "beda": [
+    {
+     "baris": "C",
+     "kolom": "Tw III",
+     "rilis": 0.08,
+     "web": 0.02
+    }
+   ],
+   "var_id": 642,
+   "judul_web": "Sumber Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjQyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T08": {
+   "status": "✅",
+   "catatan": "54 angka cocok",
+   "beda": [],
+   "var_id": 643,
+   "judul_web": "Sumber Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjQzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T09": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 631,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 5 Komponen Pengeluaran Atas Dasar Harga Berlaku Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjMxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 630,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 5 Komponen Pengeluaran Atas Dasar Harga Konstan (2010=100) Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjMwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 632,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 5 Komponen Pengeluaran Atas Dasar Harga Berlaku Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjMyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 633,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 5 Komponen Pengeluaran Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjMzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 634,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 5 Komponen Pengeluaran Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjM0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 635,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan  Atas Dasar Harga Konstan (2010=100) Menurut 5 Komponen Pengeluaran Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjM1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 641,
+   "judul_web": "Sumber Pertumbuhan (Y-on-Y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 5 Komponen Pengeluaran Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjQxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T16": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 640,
+   "judul_web": "Sumber Pertumbuhan (C-to-C) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 5 Komponen Pengeluaran Kabupaten Kolaka Timur",
+   "url": "https://koltimkab.bps.go.id/id/statistics-table/2/NjQwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  }
+ },
+ "7412": {
+  "T01": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 60,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Konawe Kepulauan",
+   "url": "https://konkepkab.bps.go.id/id/statistics-table/2/NjAjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 62,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Konstan Kabupaten Konawe Kepulauan",
+   "url": "https://konkepkab.bps.go.id/id/statistics-table/2/NjIjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 64,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Konawe Kepulauan",
+   "url": "https://konkepkab.bps.go.id/id/statistics-table/2/NjQjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 66,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Konawe Kepulauan",
+   "url": "https://konkepkab.bps.go.id/id/statistics-table/2/NjYjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 68,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Konawe Kepulauan",
+   "url": "https://konkepkab.bps.go.id/id/statistics-table/2/NjgjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 75,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Konawe Kepulauan",
+   "url": "https://konkepkab.bps.go.id/id/statistics-table/2/NzUjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T08": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T09": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 71,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Konawe Kepulauan",
+   "url": "https://konkepkab.bps.go.id/id/statistics-table/2/NzEjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 73,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Konstan 2010 Kabupaten Konawe Kepulauan",
+   "url": "https://konkepkab.bps.go.id/id/statistics-table/2/NzMjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 79,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Konawe Kepulauan",
+   "url": "https://konkepkab.bps.go.id/id/statistics-table/2/NzkjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 77,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Konawe Kepulauan",
+   "url": "https://konkepkab.bps.go.id/id/statistics-table/2/NzcjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 76,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Konawe Kepulauan",
+   "url": "https://konkepkab.bps.go.id/id/statistics-table/2/NzYjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 80,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Konawe Kepulauan",
+   "url": "https://konkepkab.bps.go.id/id/statistics-table/2/ODAjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T16": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  }
+ },
+ "7413": {
+  "T01": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 1039.01,
+     "web": null
+    }
+   ],
+   "var_id": 335,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Berlaku Menurut 17 Kategori Lapangan Usaha di Kabupaten Muna Barat",
+   "url": "https://munbarkab.bps.go.id/id/statistics-table/2/MzM1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 591.24,
+     "web": null
+    }
+   ],
+   "var_id": 336,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha di Kabupaten Muna Barat",
+   "url": "https://munbarkab.bps.go.id/id/statistics-table/2/MzM2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 100.0,
+     "web": null
+    }
+   ],
+   "var_id": 337,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Berlaku Menurut 17 Kategori Lapangan Usaha di Kabupaten Muna Barat",
+   "url": "https://munbarkab.bps.go.id/id/statistics-table/2/MzM3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 4.24,
+     "web": null
+    }
+   ],
+   "var_id": 338,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha di Kabupaten Muna Barat",
+   "url": "https://munbarkab.bps.go.id/id/statistics-table/2/MzM4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 2.48,
+     "web": null
+    }
+   ],
+   "var_id": 339,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha di Kabupaten Muna Barat",
+   "url": "https://munbarkab.bps.go.id/id/statistics-table/2/MzM5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 3.62,
+     "web": null
+    }
+   ],
+   "var_id": 340,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha di Kabupaten Muna Barat",
+   "url": "https://munbarkab.bps.go.id/id/statistics-table/2/MzQwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T08": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T09": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw I",
+     "rilis": 863.03,
+     "web": 863.31
+    },
+    {
+     "baris": "1",
+     "kolom": "Tw II",
+     "rilis": 901.24,
+     "web": 900.95
+    },
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 891.1,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 12.52,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 140.68,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 456.92,
+     "web": null
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw I",
+     "rilis": -418.82,
+     "web": -425.84
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw II",
+     "rilis": -476.6,
+     "web": -484.04
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw III",
+     "rilis": -462.21,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 1039.01,
+     "web": null
+    }
+   ],
+   "var_id": 330,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 6 Komponen Pengeluaran Atas Dasar Harga Berlaku di Kabupaten Muna Barat",
+   "url": "https://munbarkab.bps.go.id/id/statistics-table/2/MzMwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw I",
+     "rilis": 549.19,
+     "web": 549.39
+    },
+    {
+     "baris": "1",
+     "kolom": "Tw II",
+     "rilis": 560.28,
+     "web": 560.08
+    },
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 553.16,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 7.43,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 90.45,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 285.77,
+     "web": null
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw I",
+     "rilis": -322.45,
+     "web": -327.08
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw II",
+     "rilis": -346.62,
+     "web": -351.34
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw III",
+     "rilis": -345.58,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 591.24,
+     "web": null
+    }
+   ],
+   "var_id": 329,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 6 Komponen Pengeluaran Atas Dasar Harga Konstan (2010=100) di Kabupaten Muna Barat",
+   "url": "https://munbarkab.bps.go.id/id/statistics-table/2/MzI5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw I",
+     "rilis": 91.25,
+     "web": 91.28
+    },
+    {
+     "baris": "1",
+     "kolom": "Tw II",
+     "rilis": 91.74,
+     "web": 91.71
+    },
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 85.76,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 1.2,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 13.54,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 43.98,
+     "web": null
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw I",
+     "rilis": -44.28,
+     "web": -45.03
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw II",
+     "rilis": -48.51,
+     "web": -49.27
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw III",
+     "rilis": -44.49,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 100.0,
+     "web": null
+    }
+   ],
+   "var_id": 331,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 6 Komponen Pengeluaran Atas Dasar Harga Berlaku di Kabupaten Muna Barat",
+   "url": "https://munbarkab.bps.go.id/id/statistics-table/2/MzMxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw I",
+     "rilis": 1.4,
+     "web": 1.44
+    },
+    {
+     "baris": "1",
+     "kolom": "Tw II",
+     "rilis": 2.02,
+     "web": 1.95
+    },
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": -1.27,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": -14.31,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": -4.03,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 14.03,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 4.24,
+     "web": null
+    }
+   ],
+   "var_id": 332,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 6 Komponen Pengeluaran di Kabupaten Muna Barat",
+   "url": "https://munbarkab.bps.go.id/id/statistics-table/2/MzMyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw I",
+     "rilis": 5.06,
+     "web": 5.1
+    },
+    {
+     "baris": "1",
+     "kolom": "Tw II",
+     "rilis": 5.2,
+     "web": 5.17
+    },
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 3.11,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": -0.93,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 8.0,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 1.55,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 2.48,
+     "web": null
+    }
+   ],
+   "var_id": 333,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 6 Komponen Pengeluaran di Kabupaten Muna Barat",
+   "url": "https://munbarkab.bps.go.id/id/statistics-table/2/MzMzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw I",
+     "rilis": 5.06,
+     "web": 5.1
+    },
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 4.45,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 3.3,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 9.38,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": -1.78,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 3.62,
+     "web": null
+    }
+   ],
+   "var_id": 334,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 6 Komponen Pengeluaran di Kabupaten Muna Barat",
+   "url": "https://munbarkab.bps.go.id/id/statistics-table/2/MzM0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T16": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  }
+ },
+ "7414": {
+  "T01": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "A",
+     "kolom": "Tw III",
+     "rilis": 340.96,
+     "web": null
+    },
+    {
+     "baris": "B",
+     "kolom": "Tw III",
+     "rilis": 77.25,
+     "web": null
+    },
+    {
+     "baris": "C",
+     "kolom": "Tw III",
+     "rilis": 47.47,
+     "web": null
+    },
+    {
+     "baris": "D",
+     "kolom": "Tw III",
+     "rilis": 0.38,
+     "web": null
+    },
+    {
+     "baris": "E",
+     "kolom": "Tw III",
+     "rilis": 3.8,
+     "web": null
+    },
+    {
+     "baris": "F",
+     "kolom": "Tw III",
+     "rilis": 145.09,
+     "web": null
+    },
+    {
+     "baris": "G",
+     "kolom": "Tw III",
+     "rilis": 153.05,
+     "web": null
+    },
+    {
+     "baris": "H",
+     "kolom": "Tw III",
+     "rilis": 12.63,
+     "web": null
+    },
+    {
+     "baris": "I",
+     "kolom": "Tw III",
+     "rilis": 2.23,
+     "web": null
+    },
+    {
+     "baris": "J",
+     "kolom": "Tw III",
+     "rilis": 6.58,
+     "web": null
+    },
+    {
+     "baris": "K",
+     "kolom": "Tw III",
+     "rilis": 15.29,
+     "web": null
+    },
+    {
+     "baris": "L",
+     "kolom": "Tw III",
+     "rilis": 23.42,
+     "web": null
+    },
+    {
+     "baris": "M,N",
+     "kolom": "Tw III",
+     "rilis": 0.36,
+     "web": null
+    },
+    {
+     "baris": "O",
+     "kolom": "Tw III",
+     "rilis": 33.82,
+     "web": null
+    },
+    {
+     "baris": "P",
+     "kolom": "Tw III",
+     "rilis": 79.35,
+     "web": null
+    },
+    {
+     "baris": "Q",
+     "kolom": "Tw III",
+     "rilis": 8.67,
+     "web": null
+    },
+    {
+     "baris": "R,S,T,U",
+     "kolom": "Tw III",
+     "rilis": 7.25,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 957.6,
+     "web": null
+    }
+   ],
+   "var_id": 173,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Berlaku Menurut 17 Kategori Lapangan Usaha Kabupaten Buton Tengah",
+   "url": "https://butengkab.bps.go.id/id/statistics-table/2/MTczIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "A",
+     "kolom": "Tw III",
+     "rilis": 187.63,
+     "web": null
+    },
+    {
+     "baris": "B",
+     "kolom": "Tw III",
+     "rilis": 41.27,
+     "web": null
+    },
+    {
+     "baris": "C",
+     "kolom": "Tw III",
+     "rilis": 25.63,
+     "web": null
+    },
+    {
+     "baris": "D",
+     "kolom": "Tw III",
+     "rilis": 0.33,
+     "web": null
+    },
+    {
+     "baris": "E",
+     "kolom": "Tw III",
+     "rilis": 2.53,
+     "web": null
+    },
+    {
+     "baris": "F",
+     "kolom": "Tw III",
+     "rilis": 79.34,
+     "web": null
+    },
+    {
+     "baris": "G",
+     "kolom": "Tw III",
+     "rilis": 86.92,
+     "web": null
+    },
+    {
+     "baris": "H",
+     "kolom": "Tw III",
+     "rilis": 8.48,
+     "web": null
+    },
+    {
+     "baris": "I",
+     "kolom": "Tw III",
+     "rilis": 1.41,
+     "web": null
+    },
+    {
+     "baris": "J",
+     "kolom": "Tw III",
+     "rilis": 6.6,
+     "web": null
+    },
+    {
+     "baris": "K",
+     "kolom": "Tw III",
+     "rilis": 8.16,
+     "web": null
+    },
+    {
+     "baris": "L",
+     "kolom": "Tw III",
+     "rilis": 17.04,
+     "web": null
+    },
+    {
+     "baris": "M,N",
+     "kolom": "Tw III",
+     "rilis": 0.21,
+     "web": null
+    },
+    {
+     "baris": "O",
+     "kolom": "Tw III",
+     "rilis": 21.94,
+     "web": null
+    },
+    {
+     "baris": "P",
+     "kolom": "Tw III",
+     "rilis": 51.37,
+     "web": null
+    },
+    {
+     "baris": "Q",
+     "kolom": "Tw III",
+     "rilis": 6.28,
+     "web": null
+    },
+    {
+     "baris": "R,S,T,U",
+     "kolom": "Tw III",
+     "rilis": 4.97,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 550.1,
+     "web": null
+    }
+   ],
+   "var_id": 174,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Buton Tengah",
+   "url": "https://butengkab.bps.go.id/id/statistics-table/2/MTc0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "A",
+     "kolom": "Tw III",
+     "rilis": 35.61,
+     "web": null
+    },
+    {
+     "baris": "B",
+     "kolom": "Tw III",
+     "rilis": 8.07,
+     "web": null
+    },
+    {
+     "baris": "C",
+     "kolom": "Tw III",
+     "rilis": 4.96,
+     "web": null
+    },
+    {
+     "baris": "D",
+     "kolom": "Tw III",
+     "rilis": 0.04,
+     "web": null
+    },
+    {
+     "baris": "E",
+     "kolom": "Tw III",
+     "rilis": 0.4,
+     "web": null
+    },
+    {
+     "baris": "F",
+     "kolom": "Tw III",
+     "rilis": 15.15,
+     "web": null
+    },
+    {
+     "baris": "G",
+     "kolom": "Tw III",
+     "rilis": 15.98,
+     "web": null
+    },
+    {
+     "baris": "H",
+     "kolom": "Tw III",
+     "rilis": 1.32,
+     "web": null
+    },
+    {
+     "baris": "I",
+     "kolom": "Tw III",
+     "rilis": 0.23,
+     "web": null
+    },
+    {
+     "baris": "J",
+     "kolom": "Tw III",
+     "rilis": 0.69,
+     "web": null
+    },
+    {
+     "baris": "K",
+     "kolom": "Tw III",
+     "rilis": 1.6,
+     "web": null
+    },
+    {
+     "baris": "L",
+     "kolom": "Tw III",
+     "rilis": 2.45,
+     "web": null
+    },
+    {
+     "baris": "M,N",
+     "kolom": "Tw III",
+     "rilis": 0.04,
+     "web": null
+    },
+    {
+     "baris": "O",
+     "kolom": "Tw III",
+     "rilis": 3.53,
+     "web": null
+    },
+    {
+     "baris": "P",
+     "kolom": "Tw III",
+     "rilis": 8.29,
+     "web": null
+    },
+    {
+     "baris": "Q",
+     "kolom": "Tw III",
+     "rilis": 0.91,
+     "web": null
+    },
+    {
+     "baris": "R,S,T,U",
+     "kolom": "Tw III",
+     "rilis": 0.76,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 100.0,
+     "web": null
+    }
+   ],
+   "var_id": 175,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Berlaku Menurut 17 Kategori Lapangan Usaha Kabupaten Buton Tengah",
+   "url": "https://butengkab.bps.go.id/id/statistics-table/2/MTc1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "A",
+     "kolom": "Tw III",
+     "rilis": 3.88,
+     "web": null
+    },
+    {
+     "baris": "B",
+     "kolom": "Tw III",
+     "rilis": -3.69,
+     "web": null
+    },
+    {
+     "baris": "C",
+     "kolom": "Tw III",
+     "rilis": -2.37,
+     "web": null
+    },
+    {
+     "baris": "D",
+     "kolom": "Tw III",
+     "rilis": -3.99,
+     "web": null
+    },
+    {
+     "baris": "E",
+     "kolom": "Tw III",
+     "rilis": 2.2,
+     "web": null
+    },
+    {
+     "baris": "F",
+     "kolom": "Tw III",
+     "rilis": 10.11,
+     "web": null
+    },
+    {
+     "baris": "G",
+     "kolom": "Tw III",
+     "rilis": 5.43,
+     "web": null
+    },
+    {
+     "baris": "H",
+     "kolom": "Tw III",
+     "rilis": 5.7,
+     "web": null
+    },
+    {
+     "baris": "I",
+     "kolom": "Tw III",
+     "rilis": 8.18,
+     "web": null
+    },
+    {
+     "baris": "J",
+     "kolom": "Tw III",
+     "rilis": 0.66,
+     "web": null
+    },
+    {
+     "baris": "K",
+     "kolom": "Tw III",
+     "rilis": -7.8,
+     "web": null
+    },
+    {
+     "baris": "L",
+     "kolom": "Tw III",
+     "rilis": -4.33,
+     "web": null
+    },
+    {
+     "baris": "M,N",
+     "kolom": "Tw III",
+     "rilis": 5.94,
+     "web": null
+    },
+    {
+     "baris": "O",
+     "kolom": "Tw III",
+     "rilis": -0.59,
+     "web": null
+    },
+    {
+     "baris": "P",
+     "kolom": "Tw III",
+     "rilis": 5.76,
+     "web": null
+    },
+    {
+     "baris": "Q",
+     "kolom": "Tw III",
+     "rilis": 1.84,
+     "web": null
+    },
+    {
+     "baris": "R,S,T,U",
+     "kolom": "Tw III",
+     "rilis": 9.66,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 3.58,
+     "web": null
+    }
+   ],
+   "var_id": 176,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Buton Tengah",
+   "url": "https://butengkab.bps.go.id/id/statistics-table/2/MTc2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "A",
+     "kolom": "Tw III",
+     "rilis": 2.04,
+     "web": null
+    },
+    {
+     "baris": "B",
+     "kolom": "Tw III",
+     "rilis": -10.56,
+     "web": null
+    },
+    {
+     "baris": "C",
+     "kolom": "Tw III",
+     "rilis": 2.81,
+     "web": null
+    },
+    {
+     "baris": "D",
+     "kolom": "Tw III",
+     "rilis": 11.94,
+     "web": null
+    },
+    {
+     "baris": "E",
+     "kolom": "Tw III",
+     "rilis": 11.02,
+     "web": null
+    },
+    {
+     "baris": "F",
+     "kolom": "Tw III",
+     "rilis": 1.25,
+     "web": null
+    },
+    {
+     "baris": "G",
+     "kolom": "Tw III",
+     "rilis": 8.4,
+     "web": null
+    },
+    {
+     "baris": "H",
+     "kolom": "Tw III",
+     "rilis": 18.24,
+     "web": null
+    },
+    {
+     "baris": "I",
+     "kolom": "Tw III",
+     "rilis": 14.2,
+     "web": null
+    },
+    {
+     "baris": "J",
+     "kolom": "Tw III",
+     "rilis": 11.7,
+     "web": null
+    },
+    {
+     "baris": "K",
+     "kolom": "Tw III",
+     "rilis": -4.41,
+     "web": null
+    },
+    {
+     "baris": "L",
+     "kolom": "Tw III",
+     "rilis": 9.82,
+     "web": null
+    },
+    {
+     "baris": "M,N",
+     "kolom": "Tw III",
+     "rilis": 14.59,
+     "web": null
+    },
+    {
+     "baris": "O",
+     "kolom": "Tw III",
+     "rilis": 14.36,
+     "web": null
+    },
+    {
+     "baris": "P",
+     "kolom": "Tw III",
+     "rilis": 19.85,
+     "web": null
+    },
+    {
+     "baris": "Q",
+     "kolom": "Tw III",
+     "rilis": 8.76,
+     "web": null
+    },
+    {
+     "baris": "R,S,T,U",
+     "kolom": "Tw III",
+     "rilis": 9.42,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 4.39,
+     "web": null
+    }
+   ],
+   "var_id": 177,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Buton Tengah",
+   "url": "https://butengkab.bps.go.id/id/statistics-table/2/MTc3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "A",
+     "kolom": "Tw III",
+     "rilis": -0.18,
+     "web": null
+    },
+    {
+     "baris": "B",
+     "kolom": "Tw III",
+     "rilis": -6.01,
+     "web": null
+    },
+    {
+     "baris": "C",
+     "kolom": "Tw III",
+     "rilis": 3.04,
+     "web": null
+    },
+    {
+     "baris": "D",
+     "kolom": "Tw III",
+     "rilis": 11.38,
+     "web": null
+    },
+    {
+     "baris": "E",
+     "kolom": "Tw III",
+     "rilis": 3.73,
+     "web": null
+    },
+    {
+     "baris": "F",
+     "kolom": "Tw III",
+     "rilis": 8.67,
+     "web": null
+    },
+    {
+     "baris": "G",
+     "kolom": "Tw III",
+     "rilis": 12.82,
+     "web": null
+    },
+    {
+     "baris": "H",
+     "kolom": "Tw III",
+     "rilis": 12.53,
+     "web": null
+    },
+    {
+     "baris": "I",
+     "kolom": "Tw III",
+     "rilis": 19.77,
+     "web": null
+    },
+    {
+     "baris": "J",
+     "kolom": "Tw III",
+     "rilis": 11.36,
+     "web": null
+    },
+    {
+     "baris": "K",
+     "kolom": "Tw III",
+     "rilis": 4.6,
+     "web": null
+    },
+    {
+     "baris": "L",
+     "kolom": "Tw III",
+     "rilis": 7.23,
+     "web": null
+    },
+    {
+     "baris": "M,N",
+     "kolom": "Tw III",
+     "rilis": 5.02,
+     "web": null
+    },
+    {
+     "baris": "O",
+     "kolom": "Tw III",
+     "rilis": 7.26,
+     "web": null
+    },
+    {
+     "baris": "P",
+     "kolom": "Tw III",
+     "rilis": 12.86,
+     "web": null
+    },
+    {
+     "baris": "Q",
+     "kolom": "Tw III",
+     "rilis": 2.55,
+     "web": null
+    },
+    {
+     "baris": "R,S,T,U",
+     "kolom": "Tw III",
+     "rilis": 6.13,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 4.73,
+     "web": null
+    }
+   ],
+   "var_id": 178,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Buton Tengah",
+   "url": "https://butengkab.bps.go.id/id/statistics-table/2/MTc4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "A",
+     "kolom": "Tw III",
+     "rilis": 0.71,
+     "web": null
+    },
+    {
+     "baris": "B",
+     "kolom": "Tw III",
+     "rilis": -0.93,
+     "web": null
+    },
+    {
+     "baris": "C",
+     "kolom": "Tw III",
+     "rilis": 0.11,
+     "web": null
+    },
+    {
+     "baris": "D",
+     "kolom": "Tw III",
+     "rilis": 0.01,
+     "web": null
+    },
+    {
+     "baris": "E",
+     "kolom": "Tw III",
+     "rilis": 0.05,
+     "web": null
+    },
+    {
+     "baris": "F",
+     "kolom": "Tw III",
+     "rilis": 0.19,
+     "web": null
+    },
+    {
+     "baris": "G",
+     "kolom": "Tw III",
+     "rilis": 1.28,
+     "web": null
+    },
+    {
+     "baris": "H",
+     "kolom": "Tw III",
+     "rilis": 0.25,
+     "web": null
+    },
+    {
+     "baris": "I",
+     "kolom": "Tw III",
+     "rilis": 0.03,
+     "web": null
+    },
+    {
+     "baris": "J",
+     "kolom": "Tw III",
+     "rilis": 0.13,
+     "web": null
+    },
+    {
+     "baris": "K",
+     "kolom": "Tw III",
+     "rilis": -0.07,
+     "web": null
+    },
+    {
+     "baris": "L",
+     "kolom": "Tw III",
+     "rilis": 0.29,
+     "web": null
+    },
+    {
+     "baris": "M,N",
+     "kolom": "Tw III",
+     "rilis": 0.01,
+     "web": null
+    },
+    {
+     "baris": "O",
+     "kolom": "Tw III",
+     "rilis": 0.52,
+     "web": null
+    },
+    {
+     "baris": "P",
+     "kolom": "Tw III",
+     "rilis": 1.61,
+     "web": null
+    },
+    {
+     "baris": "Q",
+     "kolom": "Tw III",
+     "rilis": 0.1,
+     "web": null
+    },
+    {
+     "baris": "R,S,T,U",
+     "kolom": "Tw III",
+     "rilis": 0.08,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 4.39,
+     "web": null
+    }
+   ],
+   "var_id": 180,
+   "judul_web": "Sumber Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Buton Tengah, 2026 (persen)",
+   "url": "https://butengkab.bps.go.id/id/statistics-table/2/MTgwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T08": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "A",
+     "kolom": "Tw III",
+     "rilis": -0.06,
+     "web": null
+    },
+    {
+     "baris": "B",
+     "kolom": "Tw III",
+     "rilis": -0.53,
+     "web": null
+    },
+    {
+     "baris": "C",
+     "kolom": "Tw III",
+     "rilis": 0.15,
+     "web": null
+    },
+    {
+     "baris": "D",
+     "kolom": "Tw III",
+     "rilis": 0.01,
+     "web": null
+    },
+    {
+     "baris": "E",
+     "kolom": "Tw III",
+     "rilis": 0.02,
+     "web": null
+    },
+    {
+     "baris": "F",
+     "kolom": "Tw III",
+     "rilis": 1.16,
+     "web": null
+    },
+    {
+     "baris": "G",
+     "kolom": "Tw III",
+     "rilis": 1.87,
+     "web": null
+    },
+    {
+     "baris": "H",
+     "kolom": "Tw III",
+     "rilis": 0.18,
+     "web": null
+    },
+    {
+     "baris": "I",
+     "kolom": "Tw III",
+     "rilis": 0.04,
+     "web": null
+    },
+    {
+     "baris": "J",
+     "kolom": "Tw III",
+     "rilis": 0.13,
+     "web": null
+    },
+    {
+     "baris": "K",
+     "kolom": "Tw III",
+     "rilis": 0.07,
+     "web": null
+    },
+    {
+     "baris": "L",
+     "kolom": "Tw III",
+     "rilis": 0.23,
+     "web": null
+    },
+    {
+     "baris": "M,N",
+     "kolom": "Tw III",
+     "rilis": 0.0,
+     "web": null
+    },
+    {
+     "baris": "O",
+     "kolom": "Tw III",
+     "rilis": 0.28,
+     "web": null
+    },
+    {
+     "baris": "P",
+     "kolom": "Tw III",
+     "rilis": 1.1,
+     "web": null
+    },
+    {
+     "baris": "Q",
+     "kolom": "Tw III",
+     "rilis": 0.03,
+     "web": null
+    },
+    {
+     "baris": "R,S,T,U",
+     "kolom": "Tw III",
+     "rilis": 0.05,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 4.73,
+     "web": null
+    }
+   ],
+   "var_id": 181,
+   "judul_web": "Sumber Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kabupaten Buton Tengah, 2026 (persen)",
+   "url": "https://butengkab.bps.go.id/id/statistics-table/2/MTgxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T09": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 571.19,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 10.38,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 110.95,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 375.29,
+     "web": null
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw I",
+     "rilis": -123.58,
+     "web": -113.69
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw II",
+     "rilis": -117.78,
+     "web": -125.1
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw III",
+     "rilis": -110.22,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 957.6,
+     "web": null
+    }
+   ],
+   "var_id": 167,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 6 Komponen Pengeluaran Atas Dasar Harga Berlaku Kabupaten Buton Tengah",
+   "url": "https://butengkab.bps.go.id/id/statistics-table/2/MTY3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 313.1,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 6.24,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 65.96,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 229.99,
+     "web": null
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw I",
+     "rilis": -75.18,
+     "web": -69.26
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw II",
+     "rilis": -64.71,
+     "web": -68.96
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw III",
+     "rilis": -65.2,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 550.1,
+     "web": null
+    }
+   ],
+   "var_id": 168,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 6 Komponen Pengeluaran Atas Dasar Harga Konstan (2010=100) Kabupaten Buton Tengah",
+   "url": "https://butengkab.bps.go.id/id/statistics-table/2/MTY4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 59.65,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 1.08,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 11.59,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 39.19,
+     "web": null
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw I",
+     "rilis": -14.27,
+     "web": -13.12
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw II",
+     "rilis": -12.89,
+     "web": -13.69
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw III",
+     "rilis": -11.51,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 100.0,
+     "web": null
+    }
+   ],
+   "var_id": 169,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 6 Komponen Pengeluaran Atas Dasar Harga Berlaku Kabupaten Buton Tengah",
+   "url": "https://butengkab.bps.go.id/id/statistics-table/2/MTY5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": -0.09,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": -8.98,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 3.53,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 8.56,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 3.58,
+     "web": null
+    }
+   ],
+   "var_id": 170,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 6 Komponen Pengeluaran Kabupaten Buton Tengah",
+   "url": "https://butengkab.bps.go.id/id/statistics-table/2/MTcwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 7.17,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 6.76,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 1.54,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 11.83,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 4.39,
+     "web": null
+    }
+   ],
+   "var_id": 171,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 6 Komponen Pengeluaran Kabupaten Buton Tengah",
+   "url": "https://butengkab.bps.go.id/id/statistics-table/2/MTcxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 5.47,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 3.51,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 6.86,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 8.51,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 4.73,
+     "web": null
+    }
+   ],
+   "var_id": 172,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan  Atas Dasar Harga Konstan (2010=100) Menurut 6 Komponen Pengeluaran Kabupaten Buton Tengah",
+   "url": "https://butengkab.bps.go.id/id/statistics-table/2/MTcyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T16": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  }
+ },
+ "7415": {
+  "T01": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 76,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Buton Selatan",
+   "url": "https://buselkab.bps.go.id/id/statistics-table/2/NzYjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 77,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Konstan Kabupaten Buton Selatan",
+   "url": "https://buselkab.bps.go.id/id/statistics-table/2/NzcjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 78,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Buton Selatan",
+   "url": "https://buselkab.bps.go.id/id/statistics-table/2/NzgjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 79,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Buton Selatan",
+   "url": "https://buselkab.bps.go.id/id/statistics-table/2/NzkjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 80,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Buton Selatan",
+   "url": "https://buselkab.bps.go.id/id/statistics-table/2/ODAjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 81,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Buton Selatan",
+   "url": "https://buselkab.bps.go.id/id/statistics-table/2/ODEjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T08": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T09": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 82,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Buton Selatan",
+   "url": "https://buselkab.bps.go.id/id/statistics-table/2/ODIjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 83,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Konstan 2010 Kabupaten Buton Selatan",
+   "url": "https://buselkab.bps.go.id/id/statistics-table/2/ODMjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 84,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Buton Selatan",
+   "url": "https://buselkab.bps.go.id/id/statistics-table/2/ODQjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 86,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Buton Selatan",
+   "url": "https://buselkab.bps.go.id/id/statistics-table/2/ODYjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 88,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Buton Selatan",
+   "url": "https://buselkab.bps.go.id/id/statistics-table/2/ODgjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 89,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Buton Selatan",
+   "url": "https://buselkab.bps.go.id/id/statistics-table/2/ODkjMg==/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T16": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  }
+ },
+ "7471": {
+  "T01": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 178,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kota Kendari",
+   "url": "https://kendarikota.bps.go.id/id/statistics-table/2/MTc4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 179,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Konstan Kota Kendari",
+   "url": "https://kendarikota.bps.go.id/id/statistics-table/2/MTc5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 183,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kota Kendari",
+   "url": "https://kendarikota.bps.go.id/id/statistics-table/2/MTgzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 185,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kota Kendari",
+   "url": "https://kendarikota.bps.go.id/id/statistics-table/2/MTg1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 187,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kota Kendari",
+   "url": "https://kendarikota.bps.go.id/id/statistics-table/2/MTg3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 189,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kota Kendari",
+   "url": "https://kendarikota.bps.go.id/id/statistics-table/2/MTg5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T08": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T09": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 182,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kota Kendari",
+   "url": "https://kendarikota.bps.go.id/id/statistics-table/2/MTgyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 186,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Konstan Kota Kendari",
+   "url": "https://kendarikota.bps.go.id/id/statistics-table/2/MTg2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 188,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kota Kendari",
+   "url": "https://kendarikota.bps.go.id/id/statistics-table/2/MTg4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 190,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kota Kendari",
+   "url": "https://kendarikota.bps.go.id/id/statistics-table/2/MTkwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 191,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kota Kendari",
+   "url": "https://kendarikota.bps.go.id/id/statistics-table/2/MTkxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 192,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kota Kendari",
+   "url": "https://kendarikota.bps.go.id/id/statistics-table/2/MTkyIzI=/tabel.html",
    "jenis_tabel": "dinamis"
   },
   "T15": {

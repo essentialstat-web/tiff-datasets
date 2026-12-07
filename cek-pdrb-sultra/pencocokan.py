@@ -134,6 +134,8 @@ def bandingkan(ref_baris, web_baris, grup, tol=0.011):
             if r is None:
                 continue  # referensi kosong (mis. Tw IV) -> tidak dicek
             hasil["dicek"] += 1
+            if w is None and round(r, 2) == 0:
+                continue  # nol di rilis sering tampil '-' di website
             if w is None or abs(round(r, 2) - round(w, 2)) > tol:
                 hasil["beda"].append({"baris": k, "kolom": kol, "rilis": round(r, 2),
                                       "web": None if w is None else round(w, 2)})
