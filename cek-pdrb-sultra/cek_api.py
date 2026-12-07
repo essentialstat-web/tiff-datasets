@@ -217,6 +217,7 @@ def main():
     ap.add_argument("wilayah", nargs="*", default=sorted(WILAYAH))
     ap.add_argument("--tahun", type=int, default=2026)
     ap.add_argument("--dump", action="store_true")
+    ap.add_argument("--lanjut", action="store_true", help="lewati wilayah yang sudah tercek")
     a = ap.parse_args()
     DUMP = a.dump
     if not KEY:
@@ -226,13 +227,17 @@ def main():
     semua = json.loads(out_json.read_text()) if out_json.exists() else {}
     semua.pop("_waktu", None)
     for dom in a.wilayah:
+        if a.lanjut and dom in semua and all(h["status"] != "❓" for h in semua[dom].values()):
+            print(f"== {dom} sudah ada, dilewati", flush=True)
+            continue
         print(f"== {dom} {WILAYAH[dom][0]}", flush=True)
         try:
             semua[dom] = cek_wilayah(dom, ref[dom], a.tahun)
         except Exception as e:
             semua[dom] = {t: {"status": "❓", "catatan": f"gagal: {e}"} for t in ref[dom]}
         for t, h in semua[dom].items():
-            print(f"   {t} {nama_tabel(t):<20} {h['status']} {h.get('catatan', '')}")
+            print(f"   {t} {nama_tabel(t):<20} {h['status']} {h.get('catatan', '')}", flush=True)
+        out_json.write_text(json.dumps(semua, ensure_ascii=False, indent=1))  # simpan per wilayah
     waktu = datetime.now().strftime("%Y-%m-%d %H:%M")
     out_json.write_text(json.dumps({"_waktu": waktu, **semua}, ensure_ascii=False, indent=1))
     print("Tersimpan:", out_json, tulis_excel(semua, waktu))
