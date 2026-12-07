@@ -1,28 +1,420 @@
 {
+ "7472": {
+  "T01": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 168,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Berlaku Menurut 17 Kategori Lapangan Usaha Kota Baubau",
+   "url": "https://baubaukota.bps.go.id/id/statistics-table/2/MTY4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 169,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kota Baubau",
+   "url": "https://baubaukota.bps.go.id/id/statistics-table/2/MTY5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 174,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Berlaku Menurut 17 Kategori Lapangan Usaha Kota Baubau",
+   "url": "https://baubaukota.bps.go.id/id/statistics-table/2/MTc0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 173,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kota Baubau",
+   "url": "https://baubaukota.bps.go.id/id/statistics-table/2/MTczIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 172,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kota Baubau",
+   "url": "https://baubaukota.bps.go.id/id/statistics-table/2/MTcyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 170,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kota Baubau",
+   "url": "https://baubaukota.bps.go.id/id/statistics-table/2/MTcwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 184,
+   "judul_web": "Sumber Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kota Baubau, 2026",
+   "url": "https://baubaukota.bps.go.id/id/statistics-table/2/MTg0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T08": {
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 185,
+   "judul_web": "Sumber Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha Kota Baubau, 2026\n",
+   "url": "https://baubaukota.bps.go.id/id/statistics-table/2/MTg1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T09": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 2223.05,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 38.18,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 468.16,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 1609.63,
+     "web": null
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw I",
+     "rilis": -702.69,
+     "web": -717.88
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw II",
+     "rilis": -767.03,
+     "web": -784.48
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw III",
+     "rilis": -741.88,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 3597.15,
+     "web": null
+    }
+   ],
+   "var_id": 175,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 6 Komponen Pengeluaran Atas Dasar Harga Berlaku Kota Baubau",
+   "url": "https://baubaukota.bps.go.id/id/statistics-table/2/MTc1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 1199.77,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 22.71,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 275.3,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 890.54,
+     "web": null
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw I",
+     "rilis": -255.76,
+     "web": -265.19
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw II",
+     "rilis": -254.36,
+     "web": -265.04
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw III",
+     "rilis": -245.15,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 2143.19,
+     "web": null
+    }
+   ],
+   "var_id": 176,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 6 Komponen Pengeluaran Atas Dasar Harga Konstan (2010=100) Kota Baubau",
+   "url": "https://baubaukota.bps.go.id/id/statistics-table/2/MTc2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 61.8,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 1.06,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 13.01,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 44.75,
+     "web": null
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw I",
+     "rilis": -21.72,
+     "web": -22.19
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw II",
+     "rilis": -22.43,
+     "web": -22.94
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw III",
+     "rilis": -20.62,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 100.0,
+     "web": null
+    }
+   ],
+   "var_id": 178,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 6 Komponen Pengeluaran Atas Dasar Harga Berlaku Kota Baubau",
+   "url": "https://baubaukota.bps.go.id/id/statistics-table/2/MTc4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 0.73,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": -9.3,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": -0.85,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 7.69,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 3.72,
+     "web": null
+    }
+   ],
+   "var_id": 179,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 6 Komponen Pengeluaran Kota Baubau",
+   "url": "https://baubaukota.bps.go.id/id/statistics-table/2/MTc5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 6.69,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 1.79,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 5.23,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 5.65,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 2.75,
+     "web": null
+    }
+   ],
+   "var_id": 180,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 6 Komponen Pengeluaran Kota Baubau",
+   "url": "https://baubaukota.bps.go.id/id/statistics-table/2/MTgwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 5.48,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 6.09,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 12.21,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 10.21,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 5.11,
+     "web": null
+    }
+   ],
+   "var_id": 181,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan  Atas Dasar Harga Konstan (2010=100) Menurut 6 Komponen Pengeluaran Kota Baubau",
+   "url": "https://baubaukota.bps.go.id/id/statistics-table/2/MTgxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T16": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  }
+ },
  "7401": {
   "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 121,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Buton",
+   "url": "https://butonkab.bps.go.id/id/statistics-table/2/MTIxIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
   },
   "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 123,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Konstan Kabupaten Buton",
+   "url": "https://butonkab.bps.go.id/id/statistics-table/2/MTIzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
   },
   "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 124,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Atas Dasar Harga Berlaku Kabupaten Buton",
+   "url": "https://butonkab.bps.go.id/id/statistics-table/2/MTI0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
   },
   "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 125,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Buton",
+   "url": "https://butonkab.bps.go.id/id/statistics-table/2/MTI1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
   },
   "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 126,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Buton",
+   "url": "https://butonkab.bps.go.id/id/statistics-table/2/MTI2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
   },
   "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar (2 tabel serupa)",
+   "var_id": 127,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Lapangan Usaha Kabupaten Buton",
+   "url": "https://butonkab.bps.go.id/id/statistics-table/2/MTI3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
   },
   "T07": {
    "status": "❌",
@@ -33,952 +425,52 @@
    "catatan": "tidak ditemukan"
   },
   "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 129,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Buton",
+   "url": "https://butonkab.bps.go.id/id/statistics-table/2/MTI5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
   },
   "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 132,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Konstan 2010 Kabupaten Buton",
+   "url": "https://butonkab.bps.go.id/id/statistics-table/2/MTMyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
   },
   "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 134,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Atas Dasar Harga Berlaku Kabupaten Buton",
+   "url": "https://butonkab.bps.go.id/id/statistics-table/2/MTM0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
   },
   "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 135,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Buton",
+   "url": "https://butonkab.bps.go.id/id/statistics-table/2/MTM1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
   },
   "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 136,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Buton",
+   "url": "https://butonkab.bps.go.id/id/statistics-table/2/MTM2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
   },
   "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T15": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T16": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  }
- },
- "7402": {
-  "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T07": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T08": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T15": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T16": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  }
- },
- "7403": {
-  "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T07": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T08": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T15": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T16": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  }
- },
- "7404": {
-  "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T07": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T08": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T15": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T16": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  }
- },
- "7405": {
-  "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T07": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T08": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T15": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T16": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  }
- },
- "7406": {
-  "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T07": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T08": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T15": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T16": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  }
- },
- "7407": {
-  "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T07": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T08": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T15": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T16": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  }
- },
- "7408": {
-  "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T07": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T08": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T15": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T16": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  }
- },
- "7409": {
-  "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T07": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T08": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T15": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T16": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  }
- },
- "7410": {
-  "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T07": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T08": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T15": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T16": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  }
- },
- "7411": {
-  "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T07": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T08": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T15": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T16": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  }
- },
- "7412": {
-  "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T07": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T08": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T15": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T16": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  }
- },
- "7413": {
-  "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T07": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T08": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T15": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T16": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  }
- },
- "7414": {
-  "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T07": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T08": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T15": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T16": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  }
- },
- "7415": {
-  "T01": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T02": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T03": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T04": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T05": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T06": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T07": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T08": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T09": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T10": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T11": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T12": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T13": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
-  },
-  "T14": {
-   "status": "❌",
-   "catatan": "tidak ditemukan"
+   "status": "⚠️",
+   "catatan": "tabel ada, isi 2026 belum tersedia di API (kemungkinan baru diunggah) - cek tangkapan layar",
+   "var_id": 137,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut Pengeluaran Kabupaten Buton",
+   "url": "https://butonkab.bps.go.id/id/statistics-table/2/MTM3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
   },
   "T15": {
    "status": "❌",
