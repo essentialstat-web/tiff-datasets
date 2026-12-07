@@ -480,5 +480,413 @@
    "status": "❌",
    "catatan": "tidak ditemukan"
   }
+ },
+ "7402": {
+  "T01": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 2772.81,
+     "web": null
+    }
+   ],
+   "var_id": 414,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Berlaku Menurut 17 Kategori Lapangan Usaha di Kabupaten Muna",
+   "url": "https://munakab.bps.go.id/id/statistics-table/2/NDE0IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T02": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 1614.82,
+     "web": null
+    }
+   ],
+   "var_id": 415,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha di Kabupaten Muna",
+   "url": "https://munakab.bps.go.id/id/statistics-table/2/NDE1IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T03": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 100.0,
+     "web": null
+    }
+   ],
+   "var_id": 416,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Berlaku Menurut 17 Kategori Lapangan Usaha di Kabupaten Muna",
+   "url": "https://munakab.bps.go.id/id/statistics-table/2/NDE2IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T04": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 3.2,
+     "web": null
+    }
+   ],
+   "var_id": 417,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha di Kabupaten Muna",
+   "url": "https://munakab.bps.go.id/id/statistics-table/2/NDE3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T05": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 3.5,
+     "web": null
+    }
+   ],
+   "var_id": 418,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha di Kabupaten Muna",
+   "url": "https://munakab.bps.go.id/id/statistics-table/2/NDE4IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T06": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 4.39,
+     "web": null
+    }
+   ],
+   "var_id": 419,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 17 Kategori Lapangan Usaha di Kabupaten Muna",
+   "url": "https://munakab.bps.go.id/id/statistics-table/2/NDE5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T07": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T08": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T09": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 1778.3,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 29.03,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 344.14,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 992.52,
+     "web": null
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw I",
+     "rilis": -249.94,
+     "web": -255.49
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw II",
+     "rilis": -383.75,
+     "web": -393.87
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw III",
+     "rilis": -371.19,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 2772.81,
+     "web": null
+    }
+   ],
+   "var_id": 409,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 6 Komponen Pengeluaran Atas Dasar Harga Berlaku di Kabupaten Muna",
+   "url": "https://munakab.bps.go.id/id/statistics-table/2/NDA5IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T10": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 977.56,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 17.06,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 207.95,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 601.05,
+     "web": null
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw I",
+     "rilis": -122.87,
+     "web": -125.01
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw II",
+     "rilis": -176.7,
+     "web": -180.55
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw III",
+     "rilis": -188.79,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 1614.82,
+     "web": null
+    }
+   ],
+   "var_id": 407,
+   "judul_web": "Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 6 Komponen Pengeluaran Atas Dasar Harga Konstan (2010=100) di Kabupaten Muna",
+   "url": "https://munakab.bps.go.id/id/statistics-table/2/NDA3IzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T11": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 64.13,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 1.05,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 12.41,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 35.79,
+     "web": null
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw I",
+     "rilis": -9.72,
+     "web": -9.94
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw II",
+     "rilis": -14.47,
+     "web": -14.85
+    },
+    {
+     "baris": "5",
+     "kolom": "Tw III",
+     "rilis": -13.39,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 100.0,
+     "web": null
+    }
+   ],
+   "var_id": 410,
+   "judul_web": "Distribusi Produk Domestik Regional Bruto (PDRB) Triwulanan Menurut 6 Komponen Pengeluaran Atas Dasar Harga Berlaku di Kabupaten Muna",
+   "url": "https://munakab.bps.go.id/id/statistics-table/2/NDEwIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T12": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": -1.18,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": -12.62,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": -19.46,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 26.68,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 3.2,
+     "web": null
+    }
+   ],
+   "var_id": 411,
+   "judul_web": "Laju Pertumbuhan (q-to-q) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 6 Komponen Pengeluaran di Kabupaten Muna",
+   "url": "https://munakab.bps.go.id/id/statistics-table/2/NDExIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T13": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 2.84,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 5.81,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": -0.23,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 3.39,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 3.5,
+     "web": null
+    }
+   ],
+   "var_id": 412,
+   "judul_web": "Laju Pertumbuhan (y-on-y) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 6 Komponen Pengeluaran di Kabupaten Muna",
+   "url": "https://munakab.bps.go.id/id/statistics-table/2/NDEyIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T14": {
+   "status": "⚠️",
+   "catatan": "Tw III kosong",
+   "beda": [
+    {
+     "baris": "1",
+     "kolom": "Tw III",
+     "rilis": 5.28,
+     "web": null
+    },
+    {
+     "baris": "2",
+     "kolom": "Tw III",
+     "rilis": 3.17,
+     "web": null
+    },
+    {
+     "baris": "3",
+     "kolom": "Tw III",
+     "rilis": 6.53,
+     "web": null
+    },
+    {
+     "baris": "4",
+     "kolom": "Tw III",
+     "rilis": 1.19,
+     "web": null
+    },
+    {
+     "baris": "PDRB",
+     "kolom": "Tw III",
+     "rilis": 4.39,
+     "web": null
+    }
+   ],
+   "var_id": 413,
+   "judul_web": "Laju Pertumbuhan (c-to-c) Produk Domestik Regional Bruto (PDRB) Triwulanan Atas Dasar Harga Konstan (2010=100) Menurut 6 Komponen Pengeluaran di Kabupaten Muna",
+   "url": "https://munakab.bps.go.id/id/statistics-table/2/NDEzIzI=/tabel.html",
+   "jenis_tabel": "dinamis"
+  },
+  "T15": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  },
+  "T16": {
+   "status": "❌",
+   "catatan": "tidak ditemukan"
+  }
  }
 }
