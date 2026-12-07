@@ -52,11 +52,28 @@ lengkap dengan isi yang cocok dan bukti tangkapan layar.
 - Verifikasi awal: tabel T06 Kota Baubau di Excel identik dengan halaman website
   (PDRB c-to-c 7,26 / 6,40 / 5,11).
 
-## Langkah berikutnya
+## Script
 
-1. Lewat Web API: per domain 7401–7472, daftar tabel subjek Neraca Ekonomi → cocokkan 16 judul
-   (berdasarkan kata kunci jenis + LU/pengeluaran) → ambil isi → bandingkan dengan
-   `referensi.json` (pembulatan 2 desimal) → rekap matriks 17 × 16
-   (✅ cocok / ⚠️ ada tapi Tw III kosong atau angka beda / ❌ belum).
-2. Script Playwright untuk dijalankan di komputer pengguna: tangkapan layar halaman daftar tabel
-   dan detail tiap tabel yang ditemukan.
+| File | Dijalankan di | Fungsi |
+|---|---|---|
+| `ekstrak_referensi.py` | mana saja | Excel rilis → `referensi.json` |
+| `pencocokan.py` | (modul) | Daftar wilayah, klasifikasi judul, pembanding angka |
+| `cek_api.py` | container / mana saja | Cek via Web API BPS → `hasil_api.json`, `rekap.xlsx` |
+| `tangkap_layar.py` | **komputer pengguna** | Tangkapan layar + baca angka dari website → `bukti/`, `rekap_web.xlsx` |
+
+Status: ✅ ada & angka cocok · ⚠️ ada tapi Tw III kosong / angka beda / isi belum terbaca · ❌ belum ditemukan · ❓ gagal dicek.
+
+### Catatan Web API BPS
+- Batas permintaan ketat (`RATE_LIMITED`, jeda 60 detik); script menunggu otomatis, satu putaran penuh ±30–60 menit.
+- Tabel yang **baru diunggah** bisa sudah terdaftar di API tetapi isinya masih kosong
+  (contoh: tabel LU Baubau diperbarui 7 Des 2026, API mengembalikan data kosong). Untuk tabel seperti itu,
+  bukti isi diambil dari website lewat `tangkap_layar.py`.
+
+### Menjalankan `tangkap_layar.py` di Windows
+```
+pip install playwright openpyxl requests
+python tangkap_layar.py            (semua wilayah)
+python tangkap_layar.py 7472       (satu wilayah)
+```
+Butuh Google Chrome terpasang (jika tidak ada: `playwright install chromium`).
+Jika muncul cek keamanan Cloudflare, selesaikan di jendela browser; script menunggu.
