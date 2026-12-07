@@ -22,7 +22,7 @@ from pencocokan import WILAYAH, bandingkan, klasifikasi_web, kode_tabel, nama_ta
 HERE = Path(__file__).resolve().parent
 BASE = "https://webapi.bps.go.id/v1/api"
 SESSION = None
-KEY = os.environ.get("BPS_API_KEY", "").strip()
+KEY = os.environ.get("BPS_API_KEY", "").strip().strip("[]<>\"' ")
 DUMP = False
 
 
@@ -62,7 +62,9 @@ def daftar_semua(model, domain):
     items, page = [], 1
     while True:
         j = api("list", model=model, lang="ind", domain=domain, page=page)
-        if j.get("status") != "OK" or j.get("data-availability") != "available":
+        if j.get("status") != "OK":
+            raise RuntimeError(f"API menolak permintaan: {j.get('message') or j}")
+        if j.get("data-availability") != "available":
             break
         meta, data = j["data"][0], j["data"][1]
         items.extend(data)
@@ -75,6 +77,8 @@ def daftar_semua(model, domain):
 def ambil_data(domain, var_id, tahun):
     """Ambil tabel dinamis -> list baris {'label','nilai':[tw1..tw4,tahunan]} atau None."""
     j = api("list", model="data", lang="ind", domain=domain, var=var_id, th=tahun - 1900)
+    if str(j.get("status", "")).upper() != "OK":
+        raise RuntimeError(f"API menolak permintaan data var {var_id}: {j.get('message') or j}")
     if j.get("data-availability") != "available" or "datacontent" not in j:
         return None, j
     var = str(j["var"][0]["val"]) if j.get("var") else str(var_id)
